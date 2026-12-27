@@ -12,6 +12,7 @@ import {
 
 const router = express.Router();
 //these routes will show the dummy data initially
+//this is a safeguard against netwrok errors and server failures
 router.get("/",                  getPlacements);
 router.get("/stats",             getStats);
 router.get("/chart/yearly",      getYearlyChart);
