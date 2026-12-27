@@ -4,7 +4,7 @@ const eventSchema = new mongoose.Schema(
   {
     type: {
       type: String,
-      enum: ["hackathon", "workshop", "placement", "speaker", "guest_lecture", "competition", "coding_contest"],
+      enum: ["hackathon", "workshop", "placement", "speaker", "guest_lecture", "competition", "coding_contest","ICPC"],
       required: true,
     },
     title:            { type: String, required: true, trim: true },
