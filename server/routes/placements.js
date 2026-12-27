@@ -11,7 +11,7 @@ import {
 } from "../controllers/placementController.js";
 
 const router = express.Router();
-
+//these routes will show the dummy data initially
 router.get("/",                  getPlacements);
 router.get("/stats",             getStats);
 router.get("/chart/yearly",      getYearlyChart);
